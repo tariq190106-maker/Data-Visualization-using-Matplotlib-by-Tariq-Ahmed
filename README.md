@@ -1,13 +1,9 @@
 # 📊 Data Visualization using Matplotlib | Tariq Ahmed
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557C)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-Compatible-013243?logo=numpy&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Repo Size](https://img.shields.io/github/repo-size/tariq190106-maker/Data-Visualization-using-Matplotlib-by-Tariq-Ahmed)
-![Last Commit](https://img.shields.io/github/last-commit/tariq190106-maker/Data-Visualization-using-Matplotlib-by-Tariq-Ahmed)
 
 [![GitDiagram](https://img.shields.io/badge/GitDiagram-Architecture%20View-blueviolet?logo=github)](https://gitdiagram.com/tariq190106-maker/Data-Visualization-using-Matplotlib-by-Tariq-Ahmed)
 [![Gitingest](https://img.shields.io/badge/Gitingest-AI%20Code%20Context-orange)](https://gitingest.com/tariq190106-maker/Data-Visualization-using-Matplotlib-by-Tariq-Ahmed)
@@ -36,7 +32,6 @@ This repository provides a structured introduction to Matplotlib, covering its f
 - **Python 3** – Programming language
 - **Matplotlib** – Data visualization
 - **Jupyter Notebook** – Interactive development environment
-- **NumPy** – Numerical computing
 
 ## 📂 Project Structure
 
